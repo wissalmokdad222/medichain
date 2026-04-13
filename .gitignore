@@ -1,0 +1,26 @@
+# Node dependencies
+node_modules/
+.next/
+dist/
+build/
+*.log
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Database
+backend/medichain.db
+
+# Hardhat artifacts
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Hardhat telemetry
+contracts/deploy_output.txt

@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Very bright, clean, premium light mode */
+    --background: 0 0% 100%;
+    --foreground: 140 30% 10%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 140 30% 10%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 30% 10%;
+    
+    /* Vibrant, optimistic green */
+    --primary: 153 60% 45%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Soft teal secondary */
+    --secondary: 175 40% 90%;
+    --secondary-foreground: 175 40% 15%;
+    
+    /* Subtle grey muted */
+    --muted: 140 10% 95%;
+    --muted-foreground: 140 5% 45%;
+    
+    --accent: 153 30% 92%;
+    --accent-foreground: 153 60% 20%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 140 10% 90%;
+    --input: 140 10% 90%;
+    --ring: 153 60% 45%;
+
+    --radius: 1rem;
+  }
+
+  /* Keep a dark mode fallback but make it rich teal/green instead of pure black */
+  .dark {
+    --background: 160 40% 6%;
+    --foreground: 160 20% 98%;
+    
+    --card: 160 40% 8%;
+    --card-foreground: 160 20% 98%;
+    
+    --popover: 160 40% 8%;
+    --popover-foreground: 160 20% 98%;
+    
+    --primary: 153 70% 50%;
+    --primary-foreground: 160 40% 4%;
+    
+    --secondary: 160 30% 15%;
+    --secondary-foreground: 160 20% 98%;
+    
+    --muted: 160 30% 12%;
+    --muted-foreground: 160 20% 65%;
+    
+    --accent: 160 30% 16%;
+    --accent-foreground: 160 20% 98%;
+    
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 160 30% 14%;
+    --input: 160 30% 14%;
+    --ring: 153 70% 50%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
+
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(to right, hsl(var(--primary)), #0ea5e9);
+}
